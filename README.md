@@ -10,3 +10,5 @@
 ## Описание
 
 Проект для освоения Git, GitHub, Python, Docker и других инструментов DevOps.
+
+# Multi-remote test
