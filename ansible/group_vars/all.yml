@@ -1,0 +1,6 @@
+---
+app_image: ghcr.io/glogvinoff-tech/devops-ci-app
+app_tag: "5b3c827fa12efce75dd469ec50a6e7115194455e"
+app_container_name: devops-ci-app
+app_host_port: 5000
+app_internal_port: 5000
